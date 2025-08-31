@@ -1,0 +1,28 @@
+# V Build System (VBS)
+
+A lightweight, Python-based build system for the [V programming language](https://vlang.io), tailored for simplicity and speed.
+
+ VBS offers:
+- Incremental builds — only rebuilds changed files
+- Parallel compilation at both file and target levels
+- Dependency resolution with customizable pre- and post-commands
+- Clean targets for safe cleanup
+- JSON-based build state tracking to avoid redundant work
+
+---
+
+##  Repository
+
+Explore the source and samples on GitHub:
+
+**https://github.com/roypery2010/vbs**
+
+---
+
+##  Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/roypery2010/vbs.git
+   cd vbs
